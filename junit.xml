@@ -1,162 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="JSONPlaceholder API tests" tests="22" time="1.187">
-  <testsuite name="Users / GET all users" id="ccabfb07-45e9-483e-abd3-7a7536c821b4" timestamp="2026-12-12T00:12:00.094Z" tests="7" failures="0" errors="0" time="0.140">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="Response time is below 3000 ms" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="Status code is 200" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="Content-Type is JSON" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="Returns an array of 10 users" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="Every user matches the JSON schema" time="0.140" classname="UsersGetAllUsers"/>
-    <testcase name="User ids are unique" time="0.140" classname="UsersGetAllUsers"/>
+<testsuites name="JSONPlaceholder API tests" tests="22" time="1.520">
+  <testsuite name="Users / GET all users" id="3a49e4e3-f72c-4ae1-aecf-28bac40064d9" timestamp="2026-12-15T03:13:29.996Z" tests="7" failures="0" errors="0" time="0.046">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="Response time is below 3000 ms" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="Status code is 200" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="Content-Type is JSON" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="Returns an array of 10 users" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="Every user matches the JSON schema" time="0.046" classname="UsersGetAllUsers"/>
+    <testcase name="User ids are unique" time="0.046" classname="UsersGetAllUsers"/>
   </testsuite>
-  <testsuite name="Users / GET user by id" id="035b8abd-6b3b-4059-85fb-cc13097872a3" timestamp="2026-12-12T00:12:00.094Z" tests="7" failures="0" errors="0" time="0.034">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Response time is below 3000 ms" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Status code is 200" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Content-Type is JSON" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Id matches the requested one" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Body matches the JSON schema" time="0.034" classname="UsersGetUserById"/>
-    <testcase name="Email has a valid format" time="0.034" classname="UsersGetUserById"/>
+  <testsuite name="Users / GET user by id" id="198b1479-b748-441d-b2ed-43af08fff8d1" timestamp="2026-12-15T03:13:29.996Z" tests="7" failures="0" errors="0" time="0.018">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Response time is below 3000 ms" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Status code is 200" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Content-Type is JSON" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Id matches the requested one" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Body matches the JSON schema" time="0.018" classname="UsersGetUserById"/>
+    <testcase name="Email has a valid format" time="0.018" classname="UsersGetUserById"/>
   </testsuite>
-  <testsuite name="Users / GET user - not found (negative)" id="e3ae741b-f970-4185-84ac-2aed12e855ed" timestamp="2026-12-12T00:12:00.094Z" tests="4" failures="0" errors="0" time="0.073">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.073" classname="UsersGetUserNotFoundNegative"/>
-    <testcase name="Response time is below 3000 ms" time="0.073" classname="UsersGetUserNotFoundNegative"/>
-    <testcase name="Status code is 404" time="0.073" classname="UsersGetUserNotFoundNegative"/>
-    <testcase name="Body is an empty object" time="0.073" classname="UsersGetUserNotFoundNegative"/>
+  <testsuite name="Users / GET user - not found (negative)" id="972fd58e-dc83-44dd-aa27-a164cc6dbb00" timestamp="2026-12-15T03:13:29.996Z" tests="4" failures="0" errors="0" time="0.123">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.123" classname="UsersGetUserNotFoundNegative"/>
+    <testcase name="Response time is below 3000 ms" time="0.123" classname="UsersGetUserNotFoundNegative"/>
+    <testcase name="Status code is 404" time="0.123" classname="UsersGetUserNotFoundNegative"/>
+    <testcase name="Body is an empty object" time="0.123" classname="UsersGetUserNotFoundNegative"/>
   </testsuite>
-  <testsuite name="Users / POST create user" id="4ecbbdcc-fa85-42a0-af96-950df1a13327" timestamp="2026-12-12T00:12:00.094Z" tests="6" failures="0" errors="0" time="0.050">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.050" classname="UsersPostCreateUser"/>
-    <testcase name="Response time is below 3000 ms" time="0.050" classname="UsersPostCreateUser"/>
-    <testcase name="Status code is 201" time="0.050" classname="UsersPostCreateUser"/>
-    <testcase name="Id is assigned" time="0.050" classname="UsersPostCreateUser"/>
-    <testcase name="Sent name is echoed back" time="0.050" classname="UsersPostCreateUser"/>
-    <testcase name="Sent email is echoed back" time="0.050" classname="UsersPostCreateUser"/>
+  <testsuite name="Users / POST create user" id="e4f29176-ecb0-4eac-b4a0-025225503d06" timestamp="2026-12-15T03:13:29.996Z" tests="6" failures="0" errors="0" time="0.098">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.098" classname="UsersPostCreateUser"/>
+    <testcase name="Response time is below 3000 ms" time="0.098" classname="UsersPostCreateUser"/>
+    <testcase name="Status code is 201" time="0.098" classname="UsersPostCreateUser"/>
+    <testcase name="Id is assigned" time="0.098" classname="UsersPostCreateUser"/>
+    <testcase name="Sent name is echoed back" time="0.098" classname="UsersPostCreateUser"/>
+    <testcase name="Sent email is echoed back" time="0.098" classname="UsersPostCreateUser"/>
   </testsuite>
-  <testsuite name="Users / PUT update user" id="c00c8cf4-0eb6-4f1d-9ecb-3037ba49b90b" timestamp="2026-12-12T00:12:00.094Z" tests="6" failures="0" errors="0" time="0.073">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.073" classname="UsersPutUpdateUser"/>
-    <testcase name="Response time is below 3000 ms" time="0.073" classname="UsersPutUpdateUser"/>
-    <testcase name="Status code is 200" time="0.073" classname="UsersPutUpdateUser"/>
-    <testcase name="Content-Type is JSON" time="0.073" classname="UsersPutUpdateUser"/>
-    <testcase name="New name is returned" time="0.073" classname="UsersPutUpdateUser"/>
-    <testcase name="Id is preserved" time="0.073" classname="UsersPutUpdateUser"/>
+  <testsuite name="Users / PUT update user" id="a63f2c29-bed7-4b73-8eda-13cdc49e6c1d" timestamp="2026-12-15T03:13:29.996Z" tests="6" failures="0" errors="0" time="0.259">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.259" classname="UsersPutUpdateUser"/>
+    <testcase name="Response time is below 3000 ms" time="0.259" classname="UsersPutUpdateUser"/>
+    <testcase name="Status code is 200" time="0.259" classname="UsersPutUpdateUser"/>
+    <testcase name="Content-Type is JSON" time="0.259" classname="UsersPutUpdateUser"/>
+    <testcase name="New name is returned" time="0.259" classname="UsersPutUpdateUser"/>
+    <testcase name="Id is preserved" time="0.259" classname="UsersPutUpdateUser"/>
   </testsuite>
-  <testsuite name="Users / PATCH partially update user" id="e524944d-3598-491c-aed5-29b235c44246" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.053">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.053" classname="UsersPatchPartiallyUpdateUser"/>
-    <testcase name="Response time is below 3000 ms" time="0.053" classname="UsersPatchPartiallyUpdateUser"/>
-    <testcase name="Status code is 200" time="0.053" classname="UsersPatchPartiallyUpdateUser"/>
-    <testcase name="Content-Type is JSON" time="0.053" classname="UsersPatchPartiallyUpdateUser"/>
-    <testcase name="Patched field is returned" time="0.053" classname="UsersPatchPartiallyUpdateUser"/>
+  <testsuite name="Users / PATCH partially update user" id="e10f1a94-f67e-4b1e-ad67-e030afda1eab" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.090">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.090" classname="UsersPatchPartiallyUpdateUser"/>
+    <testcase name="Response time is below 3000 ms" time="0.090" classname="UsersPatchPartiallyUpdateUser"/>
+    <testcase name="Status code is 200" time="0.090" classname="UsersPatchPartiallyUpdateUser"/>
+    <testcase name="Content-Type is JSON" time="0.090" classname="UsersPatchPartiallyUpdateUser"/>
+    <testcase name="Patched field is returned" time="0.090" classname="UsersPatchPartiallyUpdateUser"/>
   </testsuite>
-  <testsuite name="Users / DELETE user" id="98a9f314-11db-4703-bf5d-14728f45e9b6" timestamp="2026-12-12T00:12:00.094Z" tests="3" failures="0" errors="0" time="0.052">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.052" classname="UsersDeleteUser"/>
-    <testcase name="Response time is below 3000 ms" time="0.052" classname="UsersDeleteUser"/>
-    <testcase name="Status code is 200 or 204" time="0.052" classname="UsersDeleteUser"/>
+  <testsuite name="Users / DELETE user" id="9f130622-dc47-4923-937c-ebc14482eeb7" timestamp="2026-12-15T03:13:29.996Z" tests="3" failures="0" errors="0" time="0.091">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.091" classname="UsersDeleteUser"/>
+    <testcase name="Response time is below 3000 ms" time="0.091" classname="UsersDeleteUser"/>
+    <testcase name="Status code is 200 or 204" time="0.091" classname="UsersDeleteUser"/>
   </testsuite>
-  <testsuite name="Users / GET posts of a user" id="ca279647-6999-4ab1-aded-a598b05e2d78" timestamp="2026-12-12T00:12:00.094Z" tests="6" failures="0" errors="0" time="0.038">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.038" classname="UsersGetPostsOfAUser"/>
-    <testcase name="Response time is below 3000 ms" time="0.038" classname="UsersGetPostsOfAUser"/>
-    <testcase name="Status code is 200" time="0.038" classname="UsersGetPostsOfAUser"/>
-    <testcase name="Content-Type is JSON" time="0.038" classname="UsersGetPostsOfAUser"/>
-    <testcase name="User has posts" time="0.038" classname="UsersGetPostsOfAUser"/>
-    <testcase name="All posts belong to the user" time="0.038" classname="UsersGetPostsOfAUser"/>
+  <testsuite name="Users / GET posts of a user" id="39c56489-bd4a-403b-b85e-25c941936c14" timestamp="2026-12-15T03:13:29.996Z" tests="6" failures="0" errors="0" time="0.119">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.119" classname="UsersGetPostsOfAUser"/>
+    <testcase name="Response time is below 3000 ms" time="0.119" classname="UsersGetPostsOfAUser"/>
+    <testcase name="Status code is 200" time="0.119" classname="UsersGetPostsOfAUser"/>
+    <testcase name="Content-Type is JSON" time="0.119" classname="UsersGetPostsOfAUser"/>
+    <testcase name="User has posts" time="0.119" classname="UsersGetPostsOfAUser"/>
+    <testcase name="All posts belong to the user" time="0.119" classname="UsersGetPostsOfAUser"/>
   </testsuite>
-  <testsuite name="Posts / GET all posts" id="29df8f2d-cc00-4a53-8a8a-8f8d31b6dbcb" timestamp="2026-12-12T00:12:00.094Z" tests="6" failures="0" errors="0" time="0.034">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.034" classname="PostsGetAllPosts"/>
-    <testcase name="Response time is below 3000 ms" time="0.034" classname="PostsGetAllPosts"/>
-    <testcase name="Status code is 200" time="0.034" classname="PostsGetAllPosts"/>
-    <testcase name="Content-Type is JSON" time="0.034" classname="PostsGetAllPosts"/>
-    <testcase name="Returns 100 posts" time="0.034" classname="PostsGetAllPosts"/>
-    <testcase name="Every post matches the JSON schema" time="0.034" classname="PostsGetAllPosts"/>
+  <testsuite name="Posts / GET all posts" id="70bcc052-48c7-408f-acf9-ae5b80d620ad" timestamp="2026-12-15T03:13:29.996Z" tests="6" failures="0" errors="0" time="0.014">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.014" classname="PostsGetAllPosts"/>
+    <testcase name="Response time is below 3000 ms" time="0.014" classname="PostsGetAllPosts"/>
+    <testcase name="Status code is 200" time="0.014" classname="PostsGetAllPosts"/>
+    <testcase name="Content-Type is JSON" time="0.014" classname="PostsGetAllPosts"/>
+    <testcase name="Returns 100 posts" time="0.014" classname="PostsGetAllPosts"/>
+    <testcase name="Every post matches the JSON schema" time="0.014" classname="PostsGetAllPosts"/>
   </testsuite>
-  <testsuite name="Posts / GET post by id" id="81f0a597-440f-4252-ab38-132f54783fb1" timestamp="2026-12-12T00:12:00.094Z" tests="7" failures="0" errors="0" time="0.034">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Response time is below 3000 ms" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Status code is 200" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Content-Type is JSON" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Id matches the requested one" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Body matches the JSON schema" time="0.034" classname="PostsGetPostById"/>
-    <testcase name="Title is not empty" time="0.034" classname="PostsGetPostById"/>
+  <testsuite name="Posts / GET post by id" id="85ab7853-8f5f-4932-b87c-82b2bff30c13" timestamp="2026-12-15T03:13:29.996Z" tests="7" failures="0" errors="0" time="0.012">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Response time is below 3000 ms" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Status code is 200" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Content-Type is JSON" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Id matches the requested one" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Body matches the JSON schema" time="0.012" classname="PostsGetPostById"/>
+    <testcase name="Title is not empty" time="0.012" classname="PostsGetPostById"/>
   </testsuite>
-  <testsuite name="Posts / GET posts filtered by userId" id="d9411bfe-cbed-42f7-aa82-236978daf1cb" timestamp="2026-12-12T00:12:00.094Z" tests="6" failures="0" errors="0" time="0.035">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
-    <testcase name="Response time is below 3000 ms" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
-    <testcase name="Status code is 200" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
-    <testcase name="Content-Type is JSON" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
-    <testcase name="Returns the 10 posts of the user" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
-    <testcase name="All posts belong to userId=1" time="0.035" classname="PostsGetPostsFilteredByUserId"/>
+  <testsuite name="Posts / GET posts filtered by userId" id="dbf05c9c-0dba-4eee-a24f-cb41a83ad8d9" timestamp="2026-12-15T03:13:29.996Z" tests="6" failures="0" errors="0" time="0.014">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
+    <testcase name="Response time is below 3000 ms" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
+    <testcase name="Status code is 200" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
+    <testcase name="Content-Type is JSON" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
+    <testcase name="Returns the 10 posts of the user" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
+    <testcase name="All posts belong to userId=1" time="0.014" classname="PostsGetPostsFilteredByUserId"/>
   </testsuite>
-  <testsuite name="Posts / GET posts filtered by unknown userId (negative)" id="7aec999a-1e03-4a3a-837b-a6b8c83697bf" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.051">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.051" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
-    <testcase name="Response time is below 3000 ms" time="0.051" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
-    <testcase name="Status code is 200" time="0.051" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
-    <testcase name="Content-Type is JSON" time="0.051" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
-    <testcase name="Returns an empty array" time="0.051" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
+  <testsuite name="Posts / GET posts filtered by unknown userId (negative)" id="8d223676-b900-4786-89c0-b520d445c316" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.104">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.104" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
+    <testcase name="Response time is below 3000 ms" time="0.104" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
+    <testcase name="Status code is 200" time="0.104" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
+    <testcase name="Content-Type is JSON" time="0.104" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
+    <testcase name="Returns an empty array" time="0.104" classname="PostsGetPostsFilteredByUnknownUserIdNegative"/>
   </testsuite>
-  <testsuite name="Posts / GET comments of a post" id="d4af67c1-bacf-4f4b-a7a2-06e61365cd42" timestamp="2026-12-12T00:12:00.094Z" tests="7" failures="0" errors="0" time="0.036">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="Response time is below 3000 ms" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="Status code is 200" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="Content-Type is JSON" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="Post has comments" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="Every comment matches the JSON schema" time="0.036" classname="PostsGetCommentsOfAPost"/>
-    <testcase name="All comments belong to the post" time="0.036" classname="PostsGetCommentsOfAPost"/>
+  <testsuite name="Posts / GET comments of a post" id="308f7d0e-d597-4a4c-b1b9-f3b437f9974c" timestamp="2026-12-15T03:13:29.996Z" tests="7" failures="0" errors="0" time="0.014">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="Response time is below 3000 ms" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="Status code is 200" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="Content-Type is JSON" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="Post has comments" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="Every comment matches the JSON schema" time="0.014" classname="PostsGetCommentsOfAPost"/>
+    <testcase name="All comments belong to the post" time="0.014" classname="PostsGetCommentsOfAPost"/>
   </testsuite>
-  <testsuite name="Posts / GET post - not found (negative)" id="74f81b0d-49ab-4c29-8fba-00ee5a6a6ef3" timestamp="2026-12-12T00:12:00.094Z" tests="3" failures="0" errors="0" time="0.038">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.038" classname="PostsGetPostNotFoundNegative"/>
-    <testcase name="Response time is below 3000 ms" time="0.038" classname="PostsGetPostNotFoundNegative"/>
-    <testcase name="Status code is 404" time="0.038" classname="PostsGetPostNotFoundNegative"/>
+  <testsuite name="Posts / GET post - not found (negative)" id="0a2f5e47-a137-4be1-b721-91484255f2be" timestamp="2026-12-15T03:13:29.996Z" tests="3" failures="0" errors="0" time="0.013">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.013" classname="PostsGetPostNotFoundNegative"/>
+    <testcase name="Response time is below 3000 ms" time="0.013" classname="PostsGetPostNotFoundNegative"/>
+    <testcase name="Status code is 404" time="0.013" classname="PostsGetPostNotFoundNegative"/>
   </testsuite>
-  <testsuite name="Posts / POST create post" id="d48d2826-a288-4400-8c97-2d8392b8dfe6" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.067">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.067" classname="PostsPostCreatePost"/>
-    <testcase name="Response time is below 3000 ms" time="0.067" classname="PostsPostCreatePost"/>
-    <testcase name="Status code is 201" time="0.067" classname="PostsPostCreatePost"/>
-    <testcase name="Id is assigned" time="0.067" classname="PostsPostCreatePost"/>
-    <testcase name="Sent fields are echoed back" time="0.067" classname="PostsPostCreatePost"/>
+  <testsuite name="Posts / POST create post" id="6b360c05-66f2-44cd-8ece-009cce147772" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.090">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.090" classname="PostsPostCreatePost"/>
+    <testcase name="Response time is below 3000 ms" time="0.090" classname="PostsPostCreatePost"/>
+    <testcase name="Status code is 201" time="0.090" classname="PostsPostCreatePost"/>
+    <testcase name="Id is assigned" time="0.090" classname="PostsPostCreatePost"/>
+    <testcase name="Sent fields are echoed back" time="0.090" classname="PostsPostCreatePost"/>
   </testsuite>
-  <testsuite name="Posts / PUT update post" id="4c5760a0-899c-47e6-8486-79670a906e02" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.107">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.107" classname="PostsPutUpdatePost"/>
-    <testcase name="Response time is below 3000 ms" time="0.107" classname="PostsPutUpdatePost"/>
-    <testcase name="Status code is 200" time="0.107" classname="PostsPutUpdatePost"/>
-    <testcase name="Content-Type is JSON" time="0.107" classname="PostsPutUpdatePost"/>
-    <testcase name="New title is returned" time="0.107" classname="PostsPutUpdatePost"/>
+  <testsuite name="Posts / PUT update post" id="9d9168da-df3d-4faf-90d8-0bdef9ed1c69" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.100">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.100" classname="PostsPutUpdatePost"/>
+    <testcase name="Response time is below 3000 ms" time="0.100" classname="PostsPutUpdatePost"/>
+    <testcase name="Status code is 200" time="0.100" classname="PostsPutUpdatePost"/>
+    <testcase name="Content-Type is JSON" time="0.100" classname="PostsPutUpdatePost"/>
+    <testcase name="New title is returned" time="0.100" classname="PostsPutUpdatePost"/>
   </testsuite>
-  <testsuite name="Posts / PATCH partially update post" id="a8142c3c-e661-4d75-97b7-5ac16a1500a7" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.057">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.057" classname="PostsPatchPartiallyUpdatePost"/>
-    <testcase name="Response time is below 3000 ms" time="0.057" classname="PostsPatchPartiallyUpdatePost"/>
-    <testcase name="Status code is 200" time="0.057" classname="PostsPatchPartiallyUpdatePost"/>
-    <testcase name="Content-Type is JSON" time="0.057" classname="PostsPatchPartiallyUpdatePost"/>
-    <testcase name="Patched title is returned" time="0.057" classname="PostsPatchPartiallyUpdatePost"/>
+  <testsuite name="Posts / PATCH partially update post" id="37bed142-4bc9-470c-b259-0dbfe5feff0a" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.088">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.088" classname="PostsPatchPartiallyUpdatePost"/>
+    <testcase name="Response time is below 3000 ms" time="0.088" classname="PostsPatchPartiallyUpdatePost"/>
+    <testcase name="Status code is 200" time="0.088" classname="PostsPatchPartiallyUpdatePost"/>
+    <testcase name="Content-Type is JSON" time="0.088" classname="PostsPatchPartiallyUpdatePost"/>
+    <testcase name="Patched title is returned" time="0.088" classname="PostsPatchPartiallyUpdatePost"/>
   </testsuite>
-  <testsuite name="Posts / DELETE post" id="6e15e716-a080-40e9-abe1-28187920a75e" timestamp="2026-12-12T00:12:00.094Z" tests="3" failures="0" errors="0" time="0.067">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.067" classname="PostsDeletePost"/>
-    <testcase name="Response time is below 3000 ms" time="0.067" classname="PostsDeletePost"/>
-    <testcase name="Status code is 200 or 204" time="0.067" classname="PostsDeletePost"/>
+  <testsuite name="Posts / DELETE post" id="97af8ccf-678f-4d3b-94d9-38bc7055ebc1" timestamp="2026-12-15T03:13:29.996Z" tests="3" failures="0" errors="0" time="0.090">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.090" classname="PostsDeletePost"/>
+    <testcase name="Response time is below 3000 ms" time="0.090" classname="PostsDeletePost"/>
+    <testcase name="Status code is 200 or 204" time="0.090" classname="PostsDeletePost"/>
   </testsuite>
-  <testsuite name="Scenario - chained requests / 1. Get users and remember the first id" id="b790bb67-b98b-4df6-89c0-3233b026a9f0" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.034">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.034" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
-    <testcase name="Response time is below 3000 ms" time="0.034" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
-    <testcase name="Status code is 200" time="0.034" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
-    <testcase name="Content-Type is JSON" time="0.034" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
-    <testcase name="Users list is not empty" time="0.034" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
+  <testsuite name="Scenario - chained requests / 1. Get users and remember the first id" id="6d7a404a-ebe0-4462-adf6-d384470f7504" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.017">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.017" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
+    <testcase name="Response time is below 3000 ms" time="0.017" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
+    <testcase name="Status code is 200" time="0.017" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
+    <testcase name="Content-Type is JSON" time="0.017" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
+    <testcase name="Users list is not empty" time="0.017" classname="ScenarioChainedRequests1GetUsersAndRememberTheFirstId"/>
   </testsuite>
-  <testsuite name="Scenario - chained requests / 2. Get posts of that user and remember the first post" id="cb016a3e-454a-42cd-a712-47729d9aa727" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.030">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.030" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
-    <testcase name="Response time is below 3000 ms" time="0.030" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
-    <testcase name="Status code is 200" time="0.030" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
-    <testcase name="Content-Type is JSON" time="0.030" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
-    <testcase name="All posts belong to the saved user" time="0.030" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
+  <testsuite name="Scenario - chained requests / 2. Get posts of that user and remember the first post" id="3de9cc9b-a9f7-4b36-af13-2dfa6e8f2cff" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.017">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.017" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
+    <testcase name="Response time is below 3000 ms" time="0.017" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
+    <testcase name="Status code is 200" time="0.017" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
+    <testcase name="Content-Type is JSON" time="0.017" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
+    <testcase name="All posts belong to the saved user" time="0.017" classname="ScenarioChainedRequests2GetPostsOfThatUserAndRememberTheFirstPost"/>
   </testsuite>
-  <testsuite name="Scenario - chained requests / 3. Get comments of that post" id="7aa415d4-ecb0-4249-affd-9dc17e7b284d" timestamp="2026-12-12T00:12:00.094Z" tests="5" failures="0" errors="0" time="0.033">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.033" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
-    <testcase name="Response time is below 3000 ms" time="0.033" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
-    <testcase name="Status code is 200" time="0.033" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
-    <testcase name="Content-Type is JSON" time="0.033" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
-    <testcase name="All comments belong to the saved post" time="0.033" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
+  <testsuite name="Scenario - chained requests / 3. Get comments of that post" id="90abe2d0-f78a-4487-bb6e-4c59209c1adc" timestamp="2026-12-15T03:13:29.996Z" tests="5" failures="0" errors="0" time="0.013">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.013" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
+    <testcase name="Response time is below 3000 ms" time="0.013" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
+    <testcase name="Status code is 200" time="0.013" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
+    <testcase name="Content-Type is JSON" time="0.013" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
+    <testcase name="All comments belong to the saved post" time="0.013" classname="ScenarioChainedRequests3GetCommentsOfThatPost"/>
   </testsuite>
-  <testsuite name="Scenario - chained requests / 4. Add a comment to that post" id="95c3cfd0-553b-45fc-8367-5c7eda7b5d45" timestamp="2026-12-12T00:12:00.094Z" tests="4" failures="0" errors="0" time="0.051">
-    <testcase name="Server did not fail (status &lt; 500)" time="0.051" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
-    <testcase name="Response time is below 3000 ms" time="0.051" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
-    <testcase name="Status code is 201" time="0.051" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
-    <testcase name="Comment is linked to the saved post" time="0.051" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
+  <testsuite name="Scenario - chained requests / 4. Add a comment to that post" id="0737142d-9e61-4466-9908-5c38887173f5" timestamp="2026-12-15T03:13:29.996Z" tests="4" failures="0" errors="0" time="0.090">
+    <testcase name="Server did not fail (status &lt; 500)" time="0.090" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
+    <testcase name="Response time is below 3000 ms" time="0.090" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
+    <testcase name="Status code is 201" time="0.090" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
+    <testcase name="Comment is linked to the saved post" time="0.090" classname="ScenarioChainedRequests4AddACommentToThatPost"/>
   </testsuite>
 </testsuites>
